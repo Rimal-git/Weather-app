@@ -95,7 +95,7 @@ body{
     color: rgb(247, 194, 59);
 }
 
-/* @media  screen and (max-width: 517px){
+@media  screen and (max-width: 517px){
     .searchField input{
          padding: 0.2rem 3rem;
     }
@@ -107,7 +107,7 @@ body{
         width: 100%;
     }
 }
- */
+
 .toRemove{
     display: none;
 }
